@@ -13,6 +13,7 @@ I'm a web developer.
 ### 🎤 Talks
 
 <!-- TALKS:START -->
+- 2026-11-28 [Backlog をチームの情報源とする AI チームアシスタントの権限設計と実践](https://reona5.github.io/backlog-ai-permissions/)(Backlog World 2026)
 - 2026-10-24 [DGX Spark に AI エージェントを常駐させて、Slack で協働する](https://reona5.github.io/dgx-spark-agent/)(DevelopersIO 2026 Tokyo ミニセッション)
 - 2026-10-20 [「いつ終わるのか」から設計する ── Loop Engineering入門](https://reona5.github.io/claude-code-goal/)(Claude Codeセミナー Loop Engineering編)
 <!-- TALKS:END -->
@@ -22,11 +23,11 @@ I'm a web developer.
 ### ✍️ Articles on DevelopersIO
 
 <!-- ARTICLES:START -->
+- 2026-11-29 [「Backlog をチームの情報源とする AI チームアシスタントの権限設計と実践」というタイトルで Backlog World 2026 に登壇しました](https://dev.classmethod.jp/articles/reona-backlogworld2026-ai-permissions-talk/)
 - 2026-11-24 [Ladybird の Alpha 版が出たので macOS で Chrome、Safari と比べてみた](https://dev.classmethod.jp/articles/reona-ladybird-alpha-macos/)
 - 2026-11-17 [Japan NPN Partner Agentic AI Hackathon で、AI エージェントにミニ工場を任せるためにやったこと](https://dev.classmethod.jp/articles/reona-minifab-fox-agents/)
 - 2026-11-13 [NVIDIA OpenShell の sandbox で Claude Code と Codex をサブスクリプションのまま動かす](https://dev.classmethod.jp/articles/reona-openshell-claude-code-codex/)
 - 2026-11-04 [herdr のデスクトップアプリと herdr-core を TUI 版と比べながら試してみた](https://dev.classmethod.jp/articles/reona-herdr-app-herdr-core/)
-- 2026-10-31 [Superlogical の Rex の beta 版を試してみる](https://dev.classmethod.jp/articles/reona-superlogical-rex-beta-try/)
 <!-- ARTICLES:END -->
 
 [All articles →](https://dev.classmethod.jp/author/shimada-reona/)
