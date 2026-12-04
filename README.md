@@ -23,11 +23,11 @@ I'm a web developer.
 ### ✍️ Articles on DevelopersIO
 
 <!-- ARTICLES:START -->
+- 2026-12-05 [NVIDIA DGX Spark で MoE のルーターが選ぶエキスパートを記録してみた](https://dev.classmethod.jp/articles/reona-dgx-spark-moe-router-record/)
 - 2026-11-29 [「Backlog をチームの情報源とする AI チームアシスタントの権限設計と実践」というタイトルで Backlog World 2026 に登壇しました](https://dev.classmethod.jp/articles/reona-backlogworld2026-ai-permissions-talk/)
 - 2026-11-24 [Ladybird の Alpha 版が出たので macOS で Chrome、Safari と比べてみた](https://dev.classmethod.jp/articles/reona-ladybird-alpha-macos/)
 - 2026-11-17 [Japan NPN Partner Agentic AI Hackathon で、AI エージェントにミニ工場を任せるためにやったこと](https://dev.classmethod.jp/articles/reona-minifab-fox-agents/)
 - 2026-11-13 [NVIDIA OpenShell の sandbox で Claude Code と Codex をサブスクリプションのまま動かす](https://dev.classmethod.jp/articles/reona-openshell-claude-code-codex/)
-- 2026-11-04 [herdr のデスクトップアプリと herdr-core を TUI 版と比べながら試してみた](https://dev.classmethod.jp/articles/reona-herdr-app-herdr-core/)
 <!-- ARTICLES:END -->
 
 [All articles →](https://dev.classmethod.jp/author/shimada-reona/)
